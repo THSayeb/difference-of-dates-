@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Date Difference</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="box">
+    <h2>Date Difference Calculator</h2>
+
+    <form method="POST">
+        <label>First Date:</label>
+        <input type="date" name="date1" required>
+
+        <label>Second Date:</label>
+        <input type="date" name="date2" required>
+
+        <button type="submit">Calculate</button>
+    </form>
+
+    {% if diff != None %}
+        <h3>Difference: {{ diff }} days</h3>
+    {% endif %}
+</div>
+
+</body>
+</html>
